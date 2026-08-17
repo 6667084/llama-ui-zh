@@ -27,6 +27,15 @@ llama.cpp 从 b104xx 起内置了全新的 SvelteKit WebUI（源码位于仓库 
 
 技术术语按惯例保留英文（token、Temperature、Top P、MCP、JSON 等）；参与代码相等比较的字符串（如 `SYSTEM_MESSAGE_PLACEHOLDER`）不翻译以免破坏数据兼容。
 
+<details open>
+<summary><b>更多截图</b></summary>
+
+| 对话与思考过程 | 模型选择器 | 设置 |
+|:---:|:---:|:---:|
+| ![对话](docs/screenshots/conversation.png) | ![模型选择](docs/screenshots/model-picker.png) | ![设置](docs/screenshots/settings.png) |
+
+</details>
+
 ## 快速开始
 
 要求：已安装并运行 `llama-server`（b10450 系版本）；Node.js ≥ 20 与 npm；Python 3；`rsync`。大陆网络克隆 GitHub 需要代理（脚本默认读 `http://127.0.0.1:1666`，用 `PROXY=` 覆盖）。

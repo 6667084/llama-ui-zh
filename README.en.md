@@ -27,6 +27,15 @@ Since the b104xx series, llama.cpp ships a brand-new SvelteKit web UI (source at
 
 Technical terms stay in English by convention (token, Temperature, Top P, MCP, JSON, ...); strings compared by equality in code (e.g. `SYSTEM_MESSAGE_PLACEHOLDER`) are intentionally left untranslated to preserve data compatibility.
 
+<details open>
+<summary><b>More screenshots</b></summary>
+
+| Chat with reasoning | Model picker | Settings |
+|:---:|:---:|:---:|
+| ![Conversation](docs/screenshots/conversation.png) | ![Model picker](docs/screenshots/model-picker.png) | ![Settings](docs/screenshots/settings.png) |
+
+</details>
+
 ## Quick start
 
 Requirements: a running `llama-server` (b10450-series); Node.js ≥ 20 with npm; Python 3; `rsync`. Cloning GitHub from mainland China needs a proxy (the script defaults to `http://127.0.0.1:1666`; override with `PROXY=`).
